@@ -1,0 +1,20 @@
+[
+  {
+    "content": "Последний раз видели на Бакунина 115",
+    "header": "Кот Кузя",
+    "email": "kuzya@ya.ru",
+    "img": "/kuzya.jpg"
+  },
+  {
+    "content": "Последний раз видели около парка",
+    "header": "Собака Чара",
+    "email": "chara@ya.ru",
+    "img": "/chara.jpg"
+  },
+  {
+    "content": "Потерялся возле торгового центра",
+    "header": "Попугай Кеша",
+    "email": "kesha@ya.ru",
+    "img": "/parrot.jpg"
+  }
+]
